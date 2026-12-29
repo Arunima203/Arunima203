@@ -1,43 +1,51 @@
-<h1 align="center">Hey 👋 I'm Arunima Sen</h1>
-<h3 align="center">A passionate Coder | Backend Developer | AI/ML Enthusiast | Lifelong Learner</h3>
-
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="100%" alt="coding banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=220&text=Arunima%20Sen&fontSize=60&animation=fadeIn" width="100%" alt="Arunima Sen" />
 </p>
 
-## 📌 About Me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Backend+Developer;DSA+Problem+Solver;Next+stop%3A+AI%2FML+%F0%9F%9A%80" alt="typing intro" />
+</p>
 
-- 🔭 I’m currently working on: **Backend Development projects**
-- 🌱 I’m currently learning: **AI/ML**
-- 💬 Ask me about: **Backend, DSA, Git & GitHub**
-- 📫 How to reach me: **arunimasen0302@gmail.com**
+## 🧑‍💻 whoami
 
-## 🚀 My Focus Areas
+```python
+class Arunima:
+    name      = "Arunima Sen"
+    role      = "Backend Developer"
+    languages = ["Python", "C", "C++", "JavaScript"]
+    strengths = ["DSA", "Git", "GitHub"]
+    next_goal = "AI/ML"
 
-- Backend Development
-- Data Structures and Algorithms
-- AI/ML (next goal)
+    def say_hi(self):
+        print("Thanks for visiting. Let's build something together!")
+```
 
-## 🛠️ Tech Stack
+## 🛠️ My Toolbox
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,git,github" alt="tech stack" />
 </p>
 
-## 📊 GitHub Stats
+## 🗺️ My Roadmap
+
+```mermaid
+flowchart LR
+    A[C / C++] --> B[DSA] --> C[Python + JS] --> D[Backend] --> E((AI / ML))
+```
+
+## 🔥 Streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arunima203&show_icons=true&theme=tokyonight" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunima203&layout=compact&theme=tokyonight" height="165" alt="top languages" />
+  <img src="https://streak-stats.demolab.com?user=Arunima203&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
+
+## 🤝 Let's Connect
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Arunima203&theme=tokyonight" alt="GitHub streak" />
-</p>
-
-## 🤝 Connect With Me
-
-<p>
   <a href="https://www.linkedin.com/in/arunima-sen-67408b371"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:arunimasen0302@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="footer" />
 </p>
