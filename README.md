@@ -20,10 +20,19 @@ class Arunima:
         print("Thanks for visiting. Let's build something together!")
 ```
 
-## 🛠️ My Toolbox
+## 🛠️ Languages & Tools
+
+<div align="center">
+
+| 💻 Languages | 🧰 Tools | 🎯 Next Mission |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=c,cpp,python,js" alt="c,cpp,python,js" /> | <img src="https://skillicons.dev/icons?i=git,github" alt="git,github" /> | 🤖 AI / ML |
+
+</div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,git,github" alt="tech stack" />
+  <img src="https://img.shields.io/badge/Backend-Development-8A2BE2?style=for-the-badge" alt="Backend Development" />
+  <img src="https://img.shields.io/badge/DSA-Problem_Solving-FF6F61?style=for-the-badge" alt="DSA" />
 </p>
 
 ## 🗺️ My Roadmap
