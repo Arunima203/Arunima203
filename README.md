@@ -126,8 +126,13 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Arunima203&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunima203&layout=compact&theme=radical&hide_border=true&langs_count=8" height="165" alt="top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arunima203&theme=radical" width="100%" alt="profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Arunima203&theme=radical" height="165" alt="repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Arunima203&theme=radical" height="165" alt="most commit language" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Arunima203&theme=radical" height="165" alt="stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Arunima203&theme=radical&utcOffset=5.5" height="165" alt="productive time" />
 
 </div>
 
